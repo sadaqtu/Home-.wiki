@@ -1,5 +1,4 @@
 http://org/wiki/sadaqtu
 
 Www.wikipedia.org/wiki/user:sadaqtu
-
-https://github.com/sadaqtu/gpage.wiki.git
+gpage.wiki.git
