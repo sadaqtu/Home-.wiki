@@ -1,1 +1,0 @@
-http://github.org/wiki/sadaqtu
