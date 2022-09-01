@@ -1,1 +1,1 @@
-http://www.wikipedia.org/wiki/user:sadaqtu
+http://www.wikipedia.org/wiki/sadaqtu
