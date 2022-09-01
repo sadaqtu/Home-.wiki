@@ -1,1 +1,1 @@
-http://wikipedia.org/wiki/sadaqtu
+http://github.org/wiki/sadaqtu
